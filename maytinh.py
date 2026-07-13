@@ -23,4 +23,5 @@ while True:
   elif luachoan == "2": 
     print("kết quả phép trừ:", phep_tru(num1,num2))
   else: 
-    print("không hợp lệ")
+    print("không hợp lệ") 
+# Copyright (C) 2026 [Lâm Chí Dũng] 
